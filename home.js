@@ -2,7 +2,7 @@
   var T = {
     ar: {
       p_eye: "أبريو الذهبي", p_h: "خطة واحدة بسيطة للدائرة كلها", p_sub: "ابدأ بتجربة مجانية لمدة 7 أيام. اشتراك واحد يغطي جميع أفراد دائرتك.", p_tag: "وفّر 33%", p_y: "سنوي", p_py: "في السنة", p_m: "شهري", p_pm: "في الشهر", p_fine: "الأسعار بالدولار الأمريكي، ويعرض متجرك السعر بعملتك. يمكنك الإلغاء في أي وقت. زر الاستغاثة SOS يعمل دائماً، مع الاشتراك أو بدونه.",
-      title: "أبريو: من تحبهم، قريبون دائماً",
+      title: "Abrio Family: من تحبهم، قريبون دائماً",
       soon: "قريباً على آيفون وأندرويد",
       h1a: "من تحبهم،", h1b: "قريبون دائماً.",
       lead: "أبريو خريطة خاصة لعائلتك وأصدقائك. اطمئن أن الجميع وصلوا بسلام، واستقبل تنبيهاً لطيفاً عند وصولهم، وتواصلوا بلمسة واحدة عند الحاجة.",
@@ -38,7 +38,7 @@
     },
     pt: {
       p_eye: "Abrio Gold", p_h: "Um plano simples para todo o Círculo", p_sub: "Comece com 7 dias grátis. Uma subscrição cobre todas as pessoas do seu Círculo.", p_tag: "Poupe 33%", p_y: "Anual", p_py: "por ano", p_m: "Mensal", p_pm: "por mês", p_fine: "Preços em dólares americanos; a sua loja mostra o preço na sua moeda. Cancele quando quiser. O botão SOS funciona sempre, com ou sem subscrição.",
-      title: "Abrio: quem ama, sempre por perto",
+      title: "Abrio Family: quem ama, sempre por perto",
       soon: "Em breve para iPhone e Android",
       h1a: "Quem ama,", h1b: "sempre por perto.",
       lead: "O Abrio é um mapa privado para a sua família e amigos. Saiba que todos chegaram bem, receba um alerta discreto quando chegam e fale com eles num toque quando for preciso.",
@@ -74,7 +74,7 @@
     },
     es: {
       p_eye: "Abrio Gold", p_h: "Un plan sencillo para todo el Círculo", p_sub: "Empieza con 7 días gratis. Una suscripción cubre a todas las personas de tu Círculo.", p_tag: "Ahorra un 33%", p_y: "Anual", p_py: "al año", p_m: "Mensual", p_pm: "al mes", p_fine: "Precios en dólares estadounidenses; tu tienda muestra el precio en tu moneda. Cancela cuando quieras. El botón SOS funciona siempre, con o sin suscripción.",
-      title: "Abrio: quienes quieres, siempre cerca",
+      title: "Abrio Family: quienes quieres, siempre cerca",
       soon: "Muy pronto en iPhone y Android",
       h1a: "Quienes quieres,", h1b: "siempre cerca.",
       lead: "Abrio es un mapa privado para tu familia y tus amigos. Comprueba que todos llegaron bien, recibe un aviso discreto cuando llegan y contacta con ellos con un toque cuando haga falta.",
