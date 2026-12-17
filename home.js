@@ -1,6 +1,7 @@
 (function () {
   var T = {
     ar: {
+      p_eye: "أبريو الذهبي", p_h: "خطة واحدة بسيطة للدائرة كلها", p_sub: "ابدأ بتجربة مجانية لمدة 7 أيام. اشتراك واحد يغطي جميع أفراد دائرتك.", p_tag: "وفّر 33%", p_y: "سنوي", p_py: "في السنة", p_m: "شهري", p_pm: "في الشهر", p_fine: "الأسعار بالدولار الأمريكي، ويعرض متجرك السعر بعملتك. يمكنك الإلغاء في أي وقت. زر الاستغاثة SOS يعمل دائماً، مع الاشتراك أو بدونه.",
       title: "أبريو: من تحبهم، قريبون دائماً",
       soon: "قريباً على آيفون وأندرويد",
       h1a: "من تحبهم،", h1b: "قريبون دائماً.",
@@ -36,6 +37,7 @@
       ft1: "سياسة الخصوصية", ft2: "شروط الاستخدام", ft3: "تواصل معنا"
     },
     pt: {
+      p_eye: "Abrio Gold", p_h: "Um plano simples para todo o Círculo", p_sub: "Comece com 7 dias grátis. Uma subscrição cobre todas as pessoas do seu Círculo.", p_tag: "Poupe 33%", p_y: "Anual", p_py: "por ano", p_m: "Mensal", p_pm: "por mês", p_fine: "Preços em dólares americanos; a sua loja mostra o preço na sua moeda. Cancele quando quiser. O botão SOS funciona sempre, com ou sem subscrição.",
       title: "Abrio: quem ama, sempre por perto",
       soon: "Em breve para iPhone e Android",
       h1a: "Quem ama,", h1b: "sempre por perto.",
@@ -71,6 +73,7 @@
       ft1: "Política de Privacidade", ft2: "Termos de Utilização", ft3: "Contacto"
     },
     es: {
+      p_eye: "Abrio Gold", p_h: "Un plan sencillo para todo el Círculo", p_sub: "Empieza con 7 días gratis. Una suscripción cubre a todas las personas de tu Círculo.", p_tag: "Ahorra un 33%", p_y: "Anual", p_py: "al año", p_m: "Mensual", p_pm: "al mes", p_fine: "Precios en dólares estadounidenses; tu tienda muestra el precio en tu moneda. Cancela cuando quieras. El botón SOS funciona siempre, con o sin suscripción.",
       title: "Abrio: quienes quieres, siempre cerca",
       soon: "Muy pronto en iPhone y Android",
       h1a: "Quienes quieres,", h1b: "siempre cerca.",
