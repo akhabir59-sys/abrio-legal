@@ -46,7 +46,7 @@
       a6: "نعم. افتح تبويب «الحيوانات» على الخريطة، اضغط «أضف حيواناً أليفاً» واختر صورة. وإذا ضاع، يُبلغ زر «إبلاغ عن فقدان» دائرتك كلها فوراً.",
       q7: "كيف تعمل تنبيهات السفر جواً؟",
       a7: "يقارن أبريو الموقع الذي يشاركه هاتفك أصلاً بقائمة المطارات. عندما يظهر هاتفك في مطار آخر بعيد، أسرع مما تصل إليه السيارة، تُبلَّغ دائرتك بأنك وصلت. لا حاجة لرقم الرحلة ولا تُجمع أي بيانات إضافية.",
-      ft1: "سياسة الخصوصية", ft2: "شروط الاستخدام", ft3: "تواصل معنا"
+      ft1: "سياسة الخصوصية", ft2: "شروط الاستخدام", ft3: "تواصل معنا", ft4: "الدعم"
     },
     pt: {
       p_eye: "Abrio Gold", p_h: "Um plano simples para todo o Círculo", p_sub: "Comece com 7 dias grátis. Uma subscrição cobre todas as pessoas do seu Círculo.", p_tag: "Poupe 50%", p_y: "Anual", p_py: "por ano", p_m: "Mensal", p_pm: "por mês", p_fine: "Preços em dólares americanos; a sua loja mostra o preço na sua moeda. Cancele quando quiser. O alerta de emergência funciona sempre, com ou sem subscrição.",
@@ -94,7 +94,7 @@
       a6: "Sim. Abra o separador Animais no mapa, toque em «Adicionar um animal» e escolha uma fotografia. Se ele se perder, «Comunicar perda» avisa de imediato todo o seu Círculo.",
       q7: "Como funcionam os alertas de voo?",
       a7: "A Abrio compara a localização que o seu telemóvel já partilha com uma lista de aeroportos. Quando o seu telemóvel aparece noutro aeroporto distante, mais depressa do que um carro lá chegaria, o seu Círculo fica a saber que aterrou. Não é preciso o número do voo e nada mais é recolhido.",
-      ft1: "Política de Privacidade", ft2: "Termos de Utilização", ft3: "Contacto"
+      ft1: "Política de Privacidade", ft2: "Termos de Utilização", ft3: "Contacto", ft4: "Apoio"
     },
     es: {
       p_eye: "Abrio Gold", p_h: "Un plan sencillo para todo el Círculo", p_sub: "Empieza con 7 días gratis. Una suscripción cubre a todas las personas de tu Círculo.", p_tag: "Ahorra un 50%", p_y: "Anual", p_py: "al año", p_m: "Mensual", p_pm: "al mes", p_fine: "Precios en dólares estadounidenses; tu tienda muestra el precio en tu moneda. Cancela cuando quieras. La alerta de emergencia funciona siempre, con o sin suscripción.",
@@ -142,7 +142,7 @@
       a6: "Sí. Abre la pestaña Mascotas en el mapa, toca «Añadir una mascota» y elige una foto. Si se pierde, «Avisar de pérdida» avisa al instante a todo tu Círculo.",
       q7: "¿Cómo funcionan las alertas de vuelo?",
       a7: "Abrio compara la ubicación que tu teléfono ya comparte con una lista de aeropuertos. Cuando tu teléfono aparece en otro aeropuerto lejano, antes de lo que llegaría un coche, tu Círculo sabe que has aterrizado. No hace falta el número de vuelo y no se recoge nada más.",
-      ft1: "Política de Privacidad", ft2: "Términos de Uso", ft3: "Contacto"
+      ft1: "Política de Privacidad", ft2: "Términos de Uso", ft3: "Contacto", ft4: "Ayuda"
     }
   };
 
