@@ -44,6 +44,9 @@
       s7: "الوضع المبسّط",
       q6: "هل يمكنني إضافة حيواني الأليف؟",
       a6: "نعم. افتح تبويب «الحيوانات» على الخريطة، اضغط «أضف حيواناً أليفاً» واختر صورة. وإذا ضاع، يُبلغ زر «إبلاغ عن فقدان» دائرتك كلها فوراً.",
+      s8: "اختر المكان على الخريطة",
+      q8: "كيف أسجّل الدخول؟",
+      a8: "برقم هاتفك: يرسل لك أبريو رمزاً من 6 أرقام في رسالة نصية، فلا حاجة إلى كلمة مرور. يمكنك أيضاً المتابعة باستخدام Google أو استلام الرمز بالبريد الإلكتروني.",
       q7: "كيف تعمل تنبيهات السفر جواً؟",
       a7: "يقارن أبريو الموقع الذي يشاركه هاتفك أصلاً بقائمة المطارات. عندما يظهر هاتفك في مطار آخر بعيد، أسرع مما تصل إليه السيارة، تُبلَّغ دائرتك بأنك وصلت. لا حاجة لرقم الرحلة ولا تُجمع أي بيانات إضافية.",
       ft1: "سياسة الخصوصية", ft2: "شروط الاستخدام", ft3: "تواصل معنا", ft4: "الدعم"
@@ -92,6 +95,9 @@
       s7: "Modo simples",
       q6: "Posso adicionar o meu animal de estimação?",
       a6: "Sim. Abra o separador Animais no mapa, toque em «Adicionar um animal» e escolha uma fotografia. Se ele se perder, «Comunicar perda» avisa de imediato todo o seu Círculo.",
+      s8: "Escolha o local no mapa",
+      q8: "Como inicio sessão?",
+      a8: "Com o seu número de telemóvel: a Abrio envia-lhe um código de 6 dígitos por SMS, sem palavra-passe para decorar. Também pode usar Continuar com o Google ou receber o código por email.",
       q7: "Como funcionam os alertas de voo?",
       a7: "A Abrio compara a localização que o seu telemóvel já partilha com uma lista de aeroportos. Quando o seu telemóvel aparece noutro aeroporto distante, mais depressa do que um carro lá chegaria, o seu Círculo fica a saber que aterrou. Não é preciso o número do voo e nada mais é recolhido.",
       ft1: "Política de Privacidade", ft2: "Termos de Utilização", ft3: "Contacto", ft4: "Apoio"
@@ -140,6 +146,9 @@
       s7: "Modo sencillo",
       q6: "¿Puedo añadir a mi mascota?",
       a6: "Sí. Abre la pestaña Mascotas en el mapa, toca «Añadir una mascota» y elige una foto. Si se pierde, «Avisar de pérdida» avisa al instante a todo tu Círculo.",
+      s8: "Elige el lugar en el mapa",
+      q8: "¿Cómo inicio sesión?",
+      a8: "Con tu número de móvil: Abrio te envía un código de 6 dígitos por SMS, sin contraseña que recordar. También puedes usar Continuar con Google o recibir el código por correo.",
       q7: "¿Cómo funcionan las alertas de vuelo?",
       a7: "Abrio compara la ubicación que tu teléfono ya comparte con una lista de aeropuertos. Cuando tu teléfono aparece en otro aeropuerto lejano, antes de lo que llegaría un coche, tu Círculo sabe que has aterrizado. No hace falta el número de vuelo y no se recoge nada más.",
       ft1: "Política de Privacidad", ft2: "Términos de Uso", ft3: "Contacto", ft4: "Ayuda"
@@ -158,7 +167,7 @@
     document.title = d.title;
     document.documentElement.lang = l;
     document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
-    document.getElementById("heroShot").src = "img/v9-home-" + l + ".jpg";
+    document.getElementById("heroShot").src = "img/v13-home-" + l + ".jpg";
     document.querySelectorAll(".langs button").forEach(function (b) {
       b.setAttribute("aria-pressed", b.getAttribute("data-lang") === l ? "true" : "false");
     });
