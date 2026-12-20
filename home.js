@@ -1,6 +1,7 @@
 (function () {
   var T = {
     ar: {
+      v_eye: "شاهد كيف يعمل", v_h: "أبريو في دقيقتين", v_sub: "من التسجيل حتى أول تنبيه، خطوة بخطوة. الفيديو باللغة الإنجليزية.",
       p_eye: "أبريو الذهبي", p_h: "خطة واحدة بسيطة للدائرة كلها", p_sub: "ابدأ بتجربة مجانية لمدة 7 أيام. اشتراك واحد يغطي جميع أفراد دائرتك.", p_tag: "وفّر 50%", p_y: "سنوي", p_py: "في السنة", p_m: "شهري", p_pm: "في الشهر", p_fine: "الأسعار بالدولار الأمريكي، ويعرض متجرك السعر بعملتك. يمكنك الإلغاء في أي وقت. تنبيه الطوارئ يعمل دائماً، مع الاشتراك أو بدونه.",
       title: "Abrio Family: من تحبهم، قريبون دائماً",
       soon: "قريباً على آيفون وأندرويد",
@@ -52,6 +53,7 @@
       ft1: "سياسة الخصوصية", ft2: "شروط الاستخدام", ft3: "تواصل معنا", ft4: "الدعم"
     },
     pt: {
+      v_eye: "Veja como funciona", v_h: "A Abrio em dois minutos", v_sub: "Do registo ao primeiro alerta, passo a passo. O vídeo está em inglês.",
       p_eye: "Abrio Gold", p_h: "Um plano simples para todo o Círculo", p_sub: "Comece com 7 dias grátis. Uma subscrição cobre todas as pessoas do seu Círculo.", p_tag: "Poupe 50%", p_y: "Anual", p_py: "por ano", p_m: "Mensal", p_pm: "por mês", p_fine: "Preços em dólares americanos; a sua loja mostra o preço na sua moeda. Cancele quando quiser. O alerta de emergência funciona sempre, com ou sem subscrição.",
       title: "Abrio Family: quem ama, sempre por perto",
       soon: "Em breve para iPhone e Android",
@@ -103,6 +105,7 @@
       ft1: "Política de Privacidade", ft2: "Termos de Utilização", ft3: "Contacto", ft4: "Apoio"
     },
     es: {
+      v_eye: "Mira cómo funciona", v_h: "Abrio en dos minutos", v_sub: "Desde el registro hasta tu primera alerta, paso a paso. El vídeo está en inglés.",
       p_eye: "Abrio Gold", p_h: "Un plan sencillo para todo el Círculo", p_sub: "Empieza con 7 días gratis. Una suscripción cubre a todas las personas de tu Círculo.", p_tag: "Ahorra un 50%", p_y: "Anual", p_py: "al año", p_m: "Mensual", p_pm: "al mes", p_fine: "Precios en dólares estadounidenses; tu tienda muestra el precio en tu moneda. Cancela cuando quieras. La alerta de emergencia funciona siempre, con o sin suscripción.",
       title: "Abrio Family: quienes quieres, siempre cerca",
       soon: "Muy pronto en iPhone y Android",
@@ -154,6 +157,7 @@
       ft1: "Política de Privacidad", ft2: "Términos de Uso", ft3: "Contacto", ft4: "Ayuda"
     },
     fr: {
+      v_eye: "Voyez comment ça marche", v_h: "Abrio en deux minutes", v_sub: "De l'inscription à votre première alerte, étape par étape. La vidéo est en anglais.",
       p_eye: "Abrio Gold", p_h: "Un abonnement simple pour tout le Cercle", p_sub: "Commencez par 7 jours gratuits. Un seul abonnement couvre toutes les personnes de votre Cercle.", p_tag: "Économisez 50 %", p_y: "Annuel", p_py: "par an", p_m: "Mensuel", p_pm: "par mois", p_fine: "Prix en dollars américains ; votre boutique affiche le prix dans votre devise. Annulez quand vous voulez. L'alerte d'urgence fonctionne toujours, avec ou sans abonnement.",
       title: "Abrio Family : ceux que vous aimez, toujours proches",
       soon: "Bientôt sur iPhone et Android",
