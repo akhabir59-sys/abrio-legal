@@ -19,11 +19,8 @@ img{max-width:100%;height:auto;display:block}
 .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:800 22px "Rubik",sans-serif;letter-spacing:.02em}
 .brand img{width:40px;height:40px;border-radius:11px;box-shadow:0 0 0 1px rgba(255,255,255,.18)}
 .langs{display:flex;gap:4px;background:rgba(255,255,255,.1);border-radius:999px;padding:4px}
-.langs button{font:500 14px "Rubik",sans-serif;color:#e6f1f1;background:none;border:0;border-radius:999px;padding:6px 8px;cursor:pointer;line-height:0;opacity:.75}
-.langs button svg{display:block;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.35)}
-.langs button.multi{display:flex;gap:3px;align-items:center}
-.langs button[aria-pressed=true]{background:#fff;color:var(--teal);opacity:1}
-.langs button:hover{opacity:1}
+.langs button{font:500 14px "Rubik",sans-serif;color:#e6f1f1;background:none;border:0;border-radius:999px;padding:7px 11px;cursor:pointer;letter-spacing:.3px}
+.langs button[aria-pressed=true]{background:#fff;color:var(--teal)}
 .langs button:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 
 /* hero */
@@ -144,7 +141,7 @@ footer .brand{font-size:19px}footer .brand img{width:32px;height:32px;border-rad
 @media(max-width:600px){
  .wrap{padding:0 18px}
  .top .brand span{display:none}
- .langs button{padding:5px 6px}
+ .langs button{padding:6px 9px;font-size:13.5px}
  .grid,.trust .grid{grid-template-columns:1fr}
  .phone{width:250px}
  .ring.r1{width:340px;height:340px}.ring.r2{width:480px;height:480px}
