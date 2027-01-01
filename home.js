@@ -222,7 +222,7 @@
     document.title = d.title;
     document.documentElement.lang = l;
     document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
-    document.getElementById("heroShot").src = "img/v13-home-" + (l === "fr" ? "en" : l) + ".jpg";
+    document.querySelectorAll("img[data-s]").forEach(function (i) { i.src = "img/v70-" + i.getAttribute("data-s") + "-" + l + ".jpg"; });
     // The tutorial video has its own voice and screens in every language.
     var v = document.getElementById("tut"), src = "img/tutorial-" + l + ".mp4";
     if (v.querySelector("source").getAttribute("src") !== src) {
