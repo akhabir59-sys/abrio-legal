@@ -255,4 +255,28 @@
   } else {
     rv.forEach(function (n) { n.classList.add("in"); });
   }
+  // Arrows for the picture row, for people with a mouse.
+  (function () {
+    var s = document.querySelector(".strip"); if (!s) return;
+    var w = document.createElement("div"); w.className = "stripwrap";
+    s.parentNode.insertBefore(w, s); w.appendChild(s);
+    function mk(cls, ch, d) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "sarrow " + cls;
+      b.textContent = ch; b.setAttribute("aria-label", cls === "prev" ? "Previous pictures" : "More pictures");
+      b.addEventListener("click", function () { s.scrollBy({ left: d * Math.max(260, s.clientWidth * 0.7), behavior: "smooth" }); });
+      w.appendChild(b); return b;
+    }
+    var p = mk("prev", "\u2039", -1), n = mk("next", "\u203A", 1);
+    function upd() {
+      var x = Math.abs(s.scrollLeft), max = s.scrollWidth - s.clientWidth;
+      var rtl = document.documentElement.dir === "rtl";
+      var atStart = x < 8, atEnd = x > max - 8;
+      if (max < 8) { p.hidden = n.hidden = true; return; }
+      p.hidden = rtl ? atEnd : atStart; n.hidden = rtl ? atStart : atEnd;
+    }
+    s.addEventListener("scroll", upd, { passive: true });
+    window.addEventListener("resize", upd); window.addEventListener("load", upd);
+    new MutationObserver(upd).observe(document.documentElement, { attributes: true, attributeFilter: ["dir"] });
+    upd();
+  })();
 })();
